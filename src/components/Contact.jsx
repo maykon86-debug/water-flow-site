@@ -44,7 +44,7 @@ export default function Contact({ motion }) {
               src={imageAsset("product.png")}
               width="320"
               height="320"
-              alt="Imagem original da ducha Waterflow: reservatório branco, alça azul e esguicho preto."
+              alt="Ducha Waterflow: reservatório branco, alça azul, gatilho e mangueira em espiral."
               loading="lazy"
             />
           </div>

@@ -57,8 +57,8 @@ export default function Hero({ motion }) {
         </h1>
         <div className="hero-landing">
           <div className="hero-contact-shadow" aria-hidden="true" />
-          <img className="hero-reflection" src={source} alt="" aria-hidden="true" width="719" height="1444" />
-          <img className="hero-product" src={source} width="719" height="1444" fetchPriority="high" alt="Ducha Waterflow branca, com alça azul e esguicho preto, à beira d’água." draggable="false" onLoad={prepareProduct} onPointerEnter={updateProductHover} onPointerMove={updateProductHover} onPointerLeave={() => setProductHover(false)} onPointerCancel={() => setProductHover(false)} onError={() => { productMask.current = null; setProductHover(false); if (source !== imageAsset('product.png')) setSource(imageAsset('product.png')); else setReady(true); }} />
+          <img className="hero-reflection" src={source} alt="" aria-hidden="true" width="778" height="1690" />
+          <img className="hero-product" src={source} width="778" height="1690" fetchPriority="high" alt="Ducha Waterflow branca, com alça azul, gatilho e mangueira em espiral, à beira d’água." draggable="false" onLoad={prepareProduct} onPointerEnter={updateProductHover} onPointerMove={updateProductHover} onPointerLeave={() => setProductHover(false)} onPointerCancel={() => setProductHover(false)} onError={() => { productMask.current = null; setProductHover(false); if (source !== imageAsset('product.png')) setSource(imageAsset('product.png')); else setReady(true); }} />
         </div>
         <div className="hero-bottom">
           <span className="micro">01 — O começo</span>
