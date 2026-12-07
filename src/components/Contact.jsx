@@ -57,7 +57,7 @@ export default function Contact({ motion }) {
             role="group"
             aria-label="Capacidade desejada"
           >
-            {[5, 8, 11].map((size) => (
+            {[5, 8, 10].map((size) => (
               <button
                 className={capacity === size ? "selected" : ""}
                 onClick={() => setCapacity(size)}

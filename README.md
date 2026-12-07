@@ -1,6 +1,6 @@
 # Waterflow — site oficial
 
-Landing page da Waterflow, feita em React, Vite e GSAP. O site apresenta a ducha portátil por pressão manual, os cenários de uso e as capacidades de 5, 8 e 11 litros. O contato comercial abre uma conversa pré-preenchida no WhatsApp; nenhuma mensagem é enviada automaticamente.
+Landing page da Waterflow, feita em React, Vite e GSAP. O site apresenta a ducha portátil por pressão manual, os cenários de uso e as capacidades de 5, 8 e 10 litros. O contato comercial abre uma conversa pré-preenchida no WhatsApp; nenhuma mensagem é enviada automaticamente.
 
 ## Desenvolvimento local
 
