@@ -1,0 +1,82 @@
+/* The tank body sits at 41% of the cutout width; the nozzle extends to the right. */
+.hero.hero-choreography {
+  --hero-hover-scale: 1.025;
+  --hero-hover-duration: 520ms;
+  --hero-hover-ease: cubic-bezier(.22, .61, .36, 1);
+  height: 130svh;
+  min-height: 0;
+}
+.hero-choreography[data-product-hovered="true"] { --hero-hover-duration: 620ms; }
+.hero-choreography .hero-stage { min-height: 600px; }
+.hero-shore { position: absolute !important; inset: 0; width: 100%; height: 100%; }
+.hero-shore img, .hero-shore canvas { object-position: 50% 50%; }
+.hero-shore::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: rgb(4 24 30 / 18%);
+  pointer-events: none;
+}
+.hero-choreography .hero-name { top: 13%; font-size: clamp(90px, 18vw, 280px); letter-spacing: -.04em; z-index: 2; }
+.hero-landing { position: absolute; bottom: 15%; left: 50%; width: auto; aspect-ratio: 719 / 1444; height: 49%; transform: translateX(-41%); z-index: 3; pointer-events: none; }
+.hero-product, .hero-reflection { position: absolute; bottom: 0; left: 0; right: 0; margin-inline: auto; height: 100%; width: auto; max-width: none; object-fit: contain; transform-origin: 50% 100%; }
+.hero-product {
+  z-index: 2;
+  pointer-events: auto;
+  transform-origin: 41% 100%;
+  transition: transform var(--hero-hover-duration) var(--hero-hover-ease);
+}
+.hero-choreography .hero-name-lettering {
+  display: grid;
+  transform-origin: 50% 50%;
+  transition: transform var(--hero-hover-duration) var(--hero-hover-ease);
+}
+/* Crossfade two identical glyph layers instead of repainting the fill each frame. */
+.hero-name-fill, .hero-name-outline {
+  grid-area: 1 / 1;
+  transition: opacity var(--hero-hover-duration) var(--hero-hover-ease);
+}
+.hero-name-fill { opacity: 1; }
+.hero-name-outline {
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: clamp(1.25px, .12vw, 2px) currentColor;
+  opacity: 0;
+}
+.hero-choreography[data-product-hovered="true"] .hero-product,
+.hero-choreography[data-product-hovered="true"] .hero-name-lettering { transform: scale(var(--hero-hover-scale)); }
+.hero-choreography[data-product-hovered="true"] .hero-name-fill { opacity: 0; }
+.hero-choreography[data-product-hovered="true"] .hero-name-outline { opacity: 1; }
+.hero-choreography[data-ready="false"] .hero-product,
+.hero-choreography[data-ready="false"] .hero-reflection { visibility: hidden; }
+.hero-reflection { top: 100%; bottom: auto; transform: scaleY(-1); transform-origin: 50% 50%; opacity: .13; height: 58%; width: 100%; object-fit: fill; filter: blur(2px); mask-image: linear-gradient(to top, #0008, transparent 75%); }
+.hero-contact-shadow { position: absolute; left: 11%; bottom: -3px; width: 60%; height: 9px; background: #133c45; opacity: .24; border-radius: 50%; filter: blur(6px); z-index: 1; }
+.hero-reflection, .hero-contact-shadow {
+  transition: transform var(--hero-hover-duration) var(--hero-hover-ease), opacity var(--hero-hover-duration) var(--hero-hover-ease);
+}
+.hero-reflection { transform-origin: 41% 50%; }
+.hero-choreography[data-product-hovered="true"] .hero-reflection { transform: scale(var(--hero-hover-scale), -1); opacity: .15; }
+.hero-choreography[data-product-hovered="true"] .hero-contact-shadow { transform: scaleX(var(--hero-hover-scale)); opacity: .27; }
+.hero-choreography .hero-bottom { z-index: 4; color: var(--deep); text-shadow: none; bottom: 5%; min-height: 44px; }
+.hero-choreography .hero-bottom .micro { font-size: 11px; }
+.hero-choreography .hero-signature { grid-column: 3; }
+::selection { background: #83d2de; color: #082a34; }
+:root { scrollbar-color: #6a959d #e0e9e8; }
+@media (min-width: 1800px) { .hero-choreography .hero-name { top: 11%; } }
+@media (max-width: 1024px) {
+  .hero-choreography .hero-name { top: 17%; font-size: 19vw; }
+  .hero-landing { height: 47%; bottom: 16%; }
+}
+@media (max-width: 768px) {
+  .hero.hero-choreography { height: 120svh; }
+  .hero-choreography .hero-stage { min-height: 560px; }
+  .hero-choreography .hero-name { top: 18%; font-size: 20.5vw; }
+  .hero-landing { height: 44%; bottom: 16%; }
+  .hero-choreography .hero-bottom { bottom: 6%; left: 7%; right: 7%; }
+  .hero-choreography .hero-bottom > .micro { position: absolute; top: calc(100% + 4px); left: 0; font-size: 9px; line-height: 1.3; }
+}
+@media (max-height: 620px) and (min-width: 769px) {
+  .hero-choreography .hero-stage { min-height: 460px; }
+  .hero-choreography .hero-name { top: 15%; font-size: 20vh; }
+  .hero-landing { height: 46%; }
+}

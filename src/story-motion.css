@@ -1,0 +1,67 @@
+/* The photographic stage is stable; only its contents are choreographed. */
+.story.story-motion { height: 490svh; }
+.story-motion .story-stage { height: 100svh; min-height: 0; }
+.story-motion .story-copy-stack { left: 6.5%; top: 25%; width: 40%; }
+.story-motion .chapter-copy { visibility: visible; }
+.story-motion .chapter-copy:not([data-active="true"]) { pointer-events: none; }
+.story-motion .chapter-copy h2 { font-size: clamp(58px, 6.6vw, 112px); letter-spacing: -.035em; line-height: .94; }
+.story-motion .chapter-copy .line { display: block; }
+.story-motion .chapter-label { display: flex; align-items: center; gap: 16px; font-size: 13px; letter-spacing: .015em; margin-bottom: 23px; }
+.story-motion .chapter-label > span { font-size: 11px; opacity: .7; }
+.story-motion .chapter-description { max-width: 31ch; margin-top: 30px; font-size: 15px; line-height: 1.75; }
+.story-motion .story-main-image { right: 2%; top: 13%; width: 52%; height: 75%; }
+.story-motion .story-scene { position: absolute; inset: 0; transform-origin: center; will-change: clip-path; }
+.story-motion .story-scene > .environment-scene { position: absolute; inset: 0; }
+.story-motion .story-footer { bottom: 6%; }
+.story-motion .story-progress { width: 90px; }
+.story-motion .chapter-buttons button { min-width: 44px; }
+.story-motion.is-static { height: auto; }
+.story-motion .static-chapter .chapter-copy { position: static; opacity: 1; }
+.story-motion .static-environment { height: 65svh; min-height: 360px; overflow: hidden; border-radius: 48% 52% 48% 52% / 38% 35% 65% 62%; }
+@media (max-width: 1024px) {
+  .story-motion .story-copy-stack { top: 26%; left: 5%; width: 43%; }
+  .story-motion .chapter-copy h2 { font-size: clamp(54px,7.2vw,76px); }
+  .story-motion .chapter-description { font-size: 14px; }
+  .story-motion .story-main-image { width: 51%; right: 0; top: 20%; height: 65%; }
+}
+@media (max-width: 768px) {
+  .story.story-motion { height: 520svh; margin-top: -40px; }
+  .story-motion .story-copy-stack { top: max(100px, 13%); left: 7%; width: 86%; }
+  .story-motion .chapter-copy h2 { font-size: clamp(45px, 8.8vw, 66px); line-height: .94; }
+  .story-motion .chapter-label { font-size: 12px; margin-bottom: 14px; }
+  .story-motion .chapter-description { max-width: 37ch; margin-top: 16px; font-size: 13px; line-height: 1.65; }
+  .story-motion .story-main-image { top: auto; right: 5%; bottom: 10%; width: 80%; height: 43%; }
+  .story-motion .story-footer { bottom: 3%; left: 7%; right: 7%; }
+  .story-motion .story-progress { width: 80px; }
+  .story-motion .story-caption { display: none; }
+  .story-motion.is-static { height: auto; }
+  .story-motion .static-environment { height: 48svh; min-height: 260px; }
+  .story-motion .static-chapter .chapter-copy h2 { font-size: clamp(46px,12vw,76px); }
+}
+@media (max-width: 420px) {
+  .story-motion .chapter-copy h2 { font-size: clamp(42px,12.2vw,51px); }
+  .story-motion .story-main-image { width: 88%; right: 0; height: 43%; }
+}
+@media (max-height: 700px) and (max-width: 768px) {
+  .story-motion .story-copy-stack { top: 90px; }
+  .story-motion .chapter-copy h2 { font-size: 38px; }
+  .story-motion .chapter-label { margin-bottom: 9px; }
+  .story-motion .chapter-description { font-size: 12px; margin-top: 10px; max-width: 38ch; }
+  .story-motion .story-main-image { height: 39%; bottom: 9%; }
+  .story-motion .story-footer { bottom: 1.2%; }
+}
+@media (max-height: 650px) and (min-width: 769px) {
+  .story-motion .story-copy-stack { top: 22%; }
+  .story-motion .chapter-copy h2 { font-size: clamp(44px,5.8vw,76px); }
+  .story-motion .chapter-label { margin-bottom: 12px; }
+  .story-motion .chapter-description { margin-top: 18px; font-size: 14px; }
+}
+/* Short landscape screens need two columns and room above the scene controls. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .story-motion .story-copy-stack { top: 88px; left: 5%; width: 43%; }
+  .story-motion .chapter-copy h2 { font-size: clamp(28px, 4.6vw, 42px); }
+  .story-motion .chapter-label { font-size: 11px; margin-bottom: 8px; }
+  .story-motion .chapter-description { font-size: 12px; line-height: 1.5; margin-top: 12px; max-width: 35ch; }
+  .story-motion .story-main-image { top: 22%; right: 0; bottom: auto; width: 50%; height: 62%; }
+  .story-motion .story-footer { left: 5%; right: 5%; bottom: 2%; }
+}

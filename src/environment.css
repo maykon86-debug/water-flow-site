@@ -1,0 +1,20 @@
+.environment-scene {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  isolation: isolate;
+}
+.environment-scene > img,
+.environment-scene > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+.environment-scene > canvas { opacity: 0; pointer-events: none; }
+.environment-scene > canvas.is-ready { opacity: 1; }
+.reduced-motion .environment-scene > canvas { display: none; }
