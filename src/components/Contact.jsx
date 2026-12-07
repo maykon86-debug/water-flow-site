@@ -3,7 +3,7 @@ import { gsap, revealOnScroll } from "../motion";
 import { imageAsset, whatsappUrl } from "../content";
 
 export default function Contact({ motion }) {
-  const [capacity, setCapacity] = useState(6);
+  const [capacity, setCapacity] = useState(5);
   const root = useRef(null);
   useLayoutEffect(() => {
     if (!motion) return;
@@ -57,7 +57,7 @@ export default function Contact({ motion }) {
             role="group"
             aria-label="Capacidade desejada"
           >
-            {[6, 8, 11].map((size) => (
+            {[5, 8, 11].map((size) => (
               <button
                 className={capacity === size ? "selected" : ""}
                 onClick={() => setCapacity(size)}
