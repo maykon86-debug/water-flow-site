@@ -1,4 +1,4 @@
-export const WHATSAPP = "5548991761003";
+export const WHATSAPP = "5541991761003";
 export const imageAsset = (name) => `${import.meta.env.BASE_URL}images/${name}`;
 
 export function whatsappUrl(capacity) {

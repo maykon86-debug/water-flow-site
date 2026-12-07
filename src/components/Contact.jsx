@@ -87,7 +87,7 @@ export default function Contact({ motion }) {
               de {capacity} litros, abre WhatsApp em nova aba
             </span>
           </a>
-          <p className="contact-phone">Atendimento direto · (48) 99176-1003</p>
+          <p className="contact-phone">Atendimento direto · (41) 99176-1003</p>
         </div>
       </div>
       <footer className="footer">
